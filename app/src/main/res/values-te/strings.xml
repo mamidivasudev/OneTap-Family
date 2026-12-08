@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">తోడు</string>
+    <string name="tagline">ఒక్క టచ్‌తో... మీ కుటుంబం మీకు తోడుగా.</string>
+    <string name="loading">లోడ్ అవుతోంది…</string>
+
+    <string name="back">వెనక్కి</string>
+    <string name="go_back">వెనక్కి వెళ్ళండి</string>
+    <string name="cancel">రద్దు చేయండి</string>
+    <string name="done">అయింది</string>
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="next">తర్వాత</string>
+    <string name="dismiss">మూసివేయండి</string>
+    <string name="change">మార్చండి</string>
+
+    <string name="family_title">కుటుంబం</string>
+    <string name="family_setup_subtitle">WhatsApp లో చెల్లింపులు, క్యాబ్, కాల్స్ కోసం కుటుంబ సభ్యుడిని జోడించండి.</string>
+    <string name="family_saved_title">సేవ్ చేసిన కుటుంబం</string>
+    <string name="family_focus_hint">ప్రధాన (Focus) నంబర్‌గా సెట్ చేయడానికి పేరుపై నొక్కండి.</string>
+    <string name="focus_badge">ప్రధాన</string>
+    <string name="focus_label">WhatsApp లో వీరికి పంపబడుతుంది</string>
+    <string name="tap_to_add_family">కుటుంబ సభ్యుడిని జోడించడానికి నొక్కండి</string>
+    <string name="family_fallback">కుటుంబం</string>
+    <string name="add_member_title">కొత్త సభ్యుడిని జోడించండి</string>
+    <string name="member_name">పేరు (ఉదా. అబ్బాయి, అమ్మాయి)</string>
+    <string name="member_phone">WhatsApp / ఫోన్ నంబర్</string>
+    <string name="member_phone_hint">10 అంకెల మొబైల్ నంబర్</string>
+    <string name="add_member_btn">సేవ్ చేసి ప్రధానంగా ఉంచండి</string>
+    <string name="pick_photo_hint">ప్రొఫైల్ ఫోటో పెట్టడానికి నొక్కండి (ఐచ్ఛికం)</string>
+    <string name="delete_member">తొలగించండి</string>
+    <string name="parent_name_optional">మీ పేరు (ఐచ్ఛికం)</string>
+
+    <string name="greeting">నమస్తే, %1$s</string>
+    <string name="greeting_simple">నమస్తే</string>
+    <string name="btn_family">కుటుంబం</string>
+    <string name="btn_pay">డబ్బు చెల్లించండి</string>
+    <string name="btn_cab">క్యాబ్ బుక్ చేయండి</string>
+    <string name="btn_video_call">%1$sకి WhatsApp కాల్</string>
+    <string name="btn_call">%1$sకి కాల్ చేయండి</string>
+
+    <string name="scan_title">QR స్కాన్ లేదా ఫోటో</string>
+    <string name="scan_hint">షాప్ QR వైపు చూపండి లేదా ఫోటో తీయండి</string>
+    <string name="take_photo">ఫోటో తీయండి</string>
+    <string name="scan_not_upi">QR లేదా ఫోటో తీయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="camera_needed">QR కోడ్ ఫోటో తీయడానికి కెమెరా అనుమతి కావాలి</string>
+    <string name="allow_camera">కెమెరా అనుమతించండి</string>
+    <string name="amount_title">మొత్తం నమోదు చేయండి</string>
+    <string name="amount_hint">షాపు వాళ్ళు అడిగిన మొత్తం టైప్ చేయండి</string>
+    <string name="skip_amount">మొత్తం వదిలేయండి</string>
+    <string name="share_pay_title">WhatsApp లో పంపండి</string>
+    <string name="to_shop">ఎవరికి చెల్లిస్తున్నారు</string>
+    <string name="photo_ready_hint">QR ఫోటో పంపడానికి సిద్ధంగా ఉంది</string>
+    <string name="whatsapp_send_hint">%1$s WhatsApp చాట్ తెరుచుకుంటుంది. Send నొక్కండి.</string>
+    <string name="share_to_whatsapp">%1$sకి పంపండి</string>
+    <string name="share_whatsapp">WhatsApp లో పంపండి</string>
+
+    <string name="cab_title">క్యాబ్ బుక్ చేయండి</string>
+    <string name="cab_pickup">ఎక్కే చోటు: మీరు ఉన్న ప్రదేశం</string>
+    <string name="cab_pickup_loading">మీ ప్రదేశం వెతుకుతోంది…</string>
+    <string name="cab_pickup_failed">ప్రదేశం దొరకలేదు</string>
+    <string name="cab_destination">ఎక్కడికి వెళ్లాలి?</string>
+    <string name="cab_or_type">లేదా మరో చోటు చెప్పండి / రాయండి</string>
+    <string name="cab_place_home">ఇల్లు</string>
+    <string name="cab_place_hospital">ఆసుపత్రి</string>
+    <string name="cab_place_temple">గుడి</string>
+    <string name="cab_place_market">మార్కెట్</string>
+    <string name="cab_place_station">రైల్వే స్టేషన్</string>
+    <string name="cab_place_airport">ఎయిర్‌పోర్ట్</string>
+    <string name="cab_saved_title">సేవ్ చేసిన ప్రదేశాలు</string>
+    <string name="cab_save_btn">సేవ్ చేయండి</string>
+    <string name="cab_set_locations">స్థానాలు జోడించండి</string>
+    <string name="cab_set_locations_title">ప్రదేశాలకు చిరునామాలు జోడించండి</string>
+    <string name="cab_set_locations_hint">చిరునామా రాయండి లేదా ప్రస్తుత GPS సేవ్ చేయడానికి GPS నొక్కండి.</string>
+    <string name="cab_addr_placeholder">చిరునామా లేదా పేరు</string>
+    <string name="cab_use_gps">ప్రస్తుత GPS వాడండి</string>
+    <string name="cab_speak">చెప్పండి</string>
+    <string name="no_speech">ఈ ఫోన్‌లో వాయిస్ టైపింగ్ అందుబాటులో లేదు</string>
+
+    <string name="no_phone">ఫోన్ నంబర్ సేవ్ కాలేదు</string>
+    <string name="no_whatsapp">ఈ ఫోన్‌లో WhatsApp ఇన్‌స్టాల్ కాలేదు</string>
+    <string name="offline_sms_fallback">ఇంటర్నెట్ లేదు — SMS తెరుస్తున్నాము</string>
+    <string name="no_sms_app">ఈ ఫోన్‌లో SMS యాప్ లేదు</string>
+
+    <string name="btn_ask_photo">ఫోటో పంపండి</string>
+    <string name="btn_location">నా ప్రదేశం</string>
+    <string name="btn_sos">అత్యవసరం (SOS)</string>
+    <string name="backup_call">మరొకరు: %1$sకి కాల్</string>
+    <string name="ask_photo_title">ఫోటో పంపండి</string>
+    <string name="ask_photo_to">ఫోటో తీసి %1$sకి పంపండి.</string>
+    <string name="cat_medicine">మందులు</string>
+    <string name="cat_bill">బిల్లు</string>
+    <string name="cat_screen">స్క్రీన్</string>
+    <string name="ask_photo_hint">మందులు, బిల్లు లేదా స్క్రీన్ ఫోటో తీయండి</string>
+    <string name="photo_note_hint">చిన్న నోట్ రాయండి (ఐచ్ఛికం)</string>
+    <string name="location_title">నా ప్రదేశం</string>
+    <string name="location_ready">మీ ప్రదేశం పంపడానికి సిద్ధంగా ఉంది</string>
+    <string name="battery_label">ఫోన్ బ్యాటరీ: %1$d%%</string>
+    <string name="sos_title">అత్యవసర సహాయం (SOS)</string>
+    <string name="sos_subtitle">వెంటనే కాల్ చేయండి లేదా WhatsApp లో ప్రదేశం పంపండి.</string>
+    <string name="sos_call_now">%1$sకి వెంటనే కాల్ చేయండి</string>
+    <string name="sos_whatsapp">WhatsApp లో SOS పంపండి (%1$s)</string>
+    <string name="sos_call_112">అత్యవసర సేవ (112) కాల్</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="language_title">భాషను ఎంచుకోండి</string>
+    <string name="voice_guide_title">వాయిస్ గైడెన్స్</string>
+    <string name="voice_guide_hint">మీ భాషలో సూచనలు వినిపిస్తాయి</string>
+    <string name="voice_guide_btn">వినండి</string>
+    <string name="voice_home_intro">నమస్తే. చెల్లింపు కోసం డబ్బు చెల్లించండి నొక్కండి, క్యాబ్ కోసం క్యాబ్ బుక్ చేయండి నొక్కండి, లేదా సహాయం కోసం %1$sకి కాల్ చేయండి.</string>
+    <string name="home_config_title">హోమ్ స్క్రీన్ బటన్లు</string>
+    <string name="home_config_short_hint">బటన్లను ఆన్/ఆఫ్ చేయండి</string>
+    <string name="home_config_hint">హోమ్ స్క్రీన్‌లో కనిపించే బటన్లను ఆన్ లేదా ఆఫ్ చేయండి</string>
+    <string name="manage_family_title">కుటుంబ నిర్వహణ</string>
+    <string name="manage_family_hint">కుటుంబ సభ్యులను జోడించండి లేదా మార్చండి</string>
+    <string name="app_settings_title">యాప్ సెట్టింగ్‌లు</string>
+    <string name="app_settings_hint">నోటిఫికేషన్లు, అనుమతులు మొదలైనవి</string>
+    <string name="cfg_pay">డబ్బు చెల్లించండి</string>
+    <string name="cfg_cab">క్యాబ్ బుక్ చేయండి</string>
+    <string name="cfg_ask_photo">ఫోటో పంపండి</string>
+    <string name="cfg_location">నా ప్రదేశం</string>
+    <string name="cfg_sos">అత్యవసరం (SOS)</string>
+    <string name="cfg_whatsapp_call">WhatsApp కాల్</string>
+    <string name="cfg_call">ఫోన్ కాల్</string>
+    <string name="cfg_backup_call">మరొకరు (Backup) కాల్</string>
+</resources>

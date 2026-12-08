@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Light rays -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M18,3 L18,6 M7.5,7.5 L9.8,9.8 M28.5,7.5 L26.2,9.8 M4,16 L7,16 M32,16 L29,16" />
+    <!-- Dome -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M10,25 L10,17 A8,8 0 0,1 26,17 L26,25 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.35"
+        android:pathData="M12.5,17 A5.5,5.5 0 0,1 18,11.5 L18,13.5 A3.5,3.5 0 0,0 14.5,17 Z" />
+    <!-- Base -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M8,25 L28,25 A1.5,1.5 0 0,1 28,28.5 L8,28.5 A1.5,1.5 0 0,1 8,25 Z" />
+</vector>

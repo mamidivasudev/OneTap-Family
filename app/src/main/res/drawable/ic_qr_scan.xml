@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Corner brackets -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5,11 L5,5 L11,5 M25,5 L31,5 L31,11 M5,25 L5,31 L11,31 M25,31 L31,31 L31,25" />
+    <!-- Inner QR squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,10 h6 v6 h-6 z M20,10 h6 v6 h-6 z M10,20 h6 v6 h-6 z M20,20 h2.5 v2.5 h-2.5 z M23.5,23.5 h2.5 v2.5 h-2.5 z" />
+    <!-- Red scan laser line -->
+    <path
+        android:strokeColor="#FF5252"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M7,18 L29,18" />
+</vector>

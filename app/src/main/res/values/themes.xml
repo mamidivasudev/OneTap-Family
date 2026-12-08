@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Thodu" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/thodu_green_dark</item>
+        <item name="android:windowBackground">@color/thodu_background</item>
+    </style>
+</resources>
