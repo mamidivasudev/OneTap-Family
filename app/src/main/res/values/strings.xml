@@ -120,6 +120,14 @@
     <string name="voice_guide_hint">Speak instructions in your language</string>
     <string name="voice_guide_btn">Listen</string>
     <string name="voice_home_intro">Namaste. Tap Pay to scan a QR, Book Cab for a ride, or Call %1$s for help.</string>
+    <string name="voice_scan">Point the camera at the shop\'s QR code. It scans by itself. If there is no QR, tap Take Photo.</string>
+    <string name="voice_amount">Type the amount to pay with the big numbers, then tap Next.</string>
+    <string name="voice_share_pay">Check the details, then tap the green button to send to %1$s on WhatsApp.</string>
+    <string name="voice_cab">Choose where you want to go, or tap the microphone and say the place. Then tap the green button to send to %1$s.</string>
+    <string name="voice_ask_photo">Point the camera at the medicine, bill or phone screen, then tap Take Photo.</string>
+    <string name="voice_share_photo">You can say or type a short note. Then tap the green button to send to %1$s.</string>
+    <string name="voice_location">Tap the green button to send your location to %1$s.</string>
+    <string name="voice_sos">Emergency screen. Tap the red button to call %1$s now, or call 112.</string>
     <string name="home_config_title">Home screen buttons</string>
     <string name="home_config_short_hint">Turn buttons on or off</string>
     <string name="home_config_hint">Turn buttons on or off on the home screen</string>

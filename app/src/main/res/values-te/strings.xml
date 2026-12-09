@@ -109,6 +109,14 @@
     <string name="voice_guide_hint">మీ భాషలో సూచనలు వినిపిస్తాయి</string>
     <string name="voice_guide_btn">వినండి</string>
     <string name="voice_home_intro">నమస్తే. చెల్లింపు కోసం డబ్బు చెల్లించండి నొక్కండి, క్యాబ్ కోసం క్యాబ్ బుక్ చేయండి నొక్కండి, లేదా సహాయం కోసం %1$sకి కాల్ చేయండి.</string>
+    <string name="voice_scan">దుకాణం QR కోడ్ వైపు కెమెరా పెట్టండి. అదే స్కాన్ అవుతుంది. QR లేకపోతే ఫోటో తీయి నొక్కండి.</string>
+    <string name="voice_amount">పెద్ద నంబర్లతో చెల్లించాల్సిన మొత్తం టైప్ చేసి, తర్వాత నొక్కండి.</string>
+    <string name="voice_share_pay">వివరాలు చూసి, %1$s కు వాట్సాప్‌లో పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
+    <string name="voice_cab">ఎక్కడికి వెళ్ళాలో ఎంచుకోండి, లేదా మైక్ నొక్కి చెప్పండి. తర్వాత %1$s కు పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
+    <string name="voice_ask_photo">మందులు, బిల్లు లేదా ఫోన్ స్క్రీన్ వైపు కెమెరా పెట్టి, ఫోటో తీయి నొక్కండి.</string>
+    <string name="voice_share_photo">చిన్న నోట్ చెప్పవచ్చు లేదా టైప్ చేయవచ్చు. తర్వాత %1$s కు పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
+    <string name="voice_location">మీ లొకేషన్‌ను %1$s కు పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
+    <string name="voice_sos">అత్యవసర స్క్రీన్. %1$s కు ఇప్పుడే ఫోన్ చేయడానికి ఎరుపు బటన్ నొక్కండి, లేదా 112 కు కాల్ చేయండి.</string>
     <string name="home_config_title">హోమ్ స్క్రీన్ బటన్లు</string>
     <string name="home_config_short_hint">బటన్లను ఆన్/ఆఫ్ చేయండి</string>
     <string name="home_config_hint">హోమ్ స్క్రీన్‌లో కనిపించే బటన్లను ఆన్ లేదా ఆఫ్ చేయండి</string>

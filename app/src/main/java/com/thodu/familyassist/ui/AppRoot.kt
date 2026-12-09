@@ -7,12 +7,17 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.thodu.familyassist.AppViewModel
+import com.thodu.familyassist.R
 import com.thodu.familyassist.Screen
+import com.thodu.familyassist.util.VoiceGuide
 
 @Composable
 fun AppRoot(vm: AppViewModel) {
@@ -31,6 +36,24 @@ fun AppRoot(vm: AppViewModel) {
     val backupMember = focusMember?.let { f -> members.firstOrNull { it.id != f.id } }
 
     BackHandler(enabled = vm.canGoBack(screen)) { vm.back() }
+
+    // Spoken instructions whenever a screen opens (respects the Voice guidance setting)
+    val focusName = focusMember?.name ?: stringResource(R.string.family_fallback)
+    val voiceText: String? = when (screen) {
+        Screen.ParentScan -> stringResource(R.string.voice_scan)
+        is Screen.ParentAmount -> stringResource(R.string.voice_amount)
+        is Screen.ParentSharePay -> stringResource(R.string.voice_share_pay, focusName)
+        Screen.ParentCab -> stringResource(R.string.voice_cab, focusName)
+        Screen.ParentAskPhoto -> stringResource(R.string.voice_ask_photo)
+        is Screen.ParentSharePhoto -> stringResource(R.string.voice_share_photo, focusName)
+        Screen.ParentLocation -> stringResource(R.string.voice_location, focusName)
+        Screen.ParentSos -> stringResource(R.string.voice_sos, focusName)
+        else -> null
+    }
+    val appContext = LocalContext.current
+    LaunchedEffect(screen) {
+        if (voiceText != null) VoiceGuide.speak(appContext, voiceText) else VoiceGuide.stop()
+    }
 
     Box(
         Modifier

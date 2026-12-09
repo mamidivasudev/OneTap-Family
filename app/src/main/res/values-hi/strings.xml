@@ -109,6 +109,14 @@
     <string name="voice_guide_hint">अपनी भाषा में निर्देश सुनें</string>
     <string name="voice_guide_btn">सुनें</string>
     <string name="voice_home_intro">नमस्ते। भुगतान के लिए पैसे दें दबाएं, कैब के लिए कैब बुक करें दबाएं, या मदद के लिए %1$s को फ़ोन करें।</string>
+    <string name="voice_scan">दुकान के QR कोड की तरफ़ कैमरा रखें। यह अपने आप स्कैन होगा। QR न हो तो फ़ोटो लें दबाएँ।</string>
+    <string name="voice_amount">बड़े नंबरों से भुगतान की रकम लिखें, फिर आगे दबाएँ।</string>
+    <string name="voice_share_pay">जानकारी देखें, फिर %1$s को व्हाट्सऐप पर भेजने के लिए हरा बटन दबाएँ।</string>
+    <string name="voice_cab">कहाँ जाना है चुनें, या माइक दबाकर जगह बोलें। फिर %1$s को भेजने के लिए हरा बटन दबाएँ।</string>
+    <string name="voice_ask_photo">दवा, बिल या फ़ोन की स्क्रीन की तरफ़ कैमरा रखें, फिर फ़ोटो लें दबाएँ।</string>
+    <string name="voice_share_photo">आप छोटा सा नोट बोल या लिख सकते हैं। फिर %1$s को भेजने के लिए हरा बटन दबाएँ।</string>
+    <string name="voice_location">अपनी लोकेशन %1$s को भेजने के लिए हरा बटन दबाएँ।</string>
+    <string name="voice_sos">आपातकालीन स्क्रीन। %1$s को अभी फ़ोन करने के लिए लाल बटन दबाएँ, या 112 पर कॉल करें।</string>
     <string name="home_config_title">होम स्क्रीन बटन</string>
     <string name="home_config_short_hint">बटन चालू या बंद करें</string>
     <string name="home_config_hint">होम स्क्रीन पर दिखने वाले बटन चालू या बंद करें</string>
