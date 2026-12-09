@@ -40,6 +40,7 @@ fun AppRoot(vm: AppViewModel) {
     // Spoken instructions whenever a screen opens (respects the Voice guidance setting)
     val focusName = focusMember?.name ?: stringResource(R.string.family_fallback)
     val voiceText: String? = when (screen) {
+        Screen.ParentHome -> if (focusMember != null) stringResource(R.string.voice_home_intro, focusName) else null
         Screen.ParentScan -> stringResource(R.string.voice_scan)
         is Screen.ParentAmount -> stringResource(R.string.voice_amount)
         is Screen.ParentSharePay -> stringResource(R.string.voice_share_pay, focusName)
