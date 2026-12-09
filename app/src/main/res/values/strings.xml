@@ -128,6 +128,8 @@
     <string name="voice_share_photo">You can say or type a short note. Then tap the green button to send to %1$s.</string>
     <string name="voice_location">Tap the green button to send your location to %1$s.</string>
     <string name="voice_sos">Emergency screen. Tap the red button to call %1$s now, or call 112.</string>
+    <string name="voice_family">Add the name and phone number of the family member who will help you. Then save.</string>
+    <string name="voice_settings">Here you can change the language, choose which buttons show on the home screen, and manage your family.</string>
     <string name="home_config_title">Home screen buttons</string>
     <string name="home_config_short_hint">Turn buttons on or off</string>
     <string name="home_config_hint">Turn buttons on or off on the home screen</string>

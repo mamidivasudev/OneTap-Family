@@ -41,6 +41,8 @@ fun AppRoot(vm: AppViewModel) {
     val focusName = focusMember?.name ?: stringResource(R.string.family_fallback)
     val voiceText: String? = when (screen) {
         Screen.ParentHome -> if (focusMember != null) stringResource(R.string.voice_home_intro, focusName) else null
+        is Screen.FamilySetup -> stringResource(R.string.voice_family)
+        is Screen.Settings -> stringResource(R.string.voice_settings)
         Screen.ParentScan -> stringResource(R.string.voice_scan)
         is Screen.ParentAmount -> stringResource(R.string.voice_amount)
         is Screen.ParentSharePay -> stringResource(R.string.voice_share_pay, focusName)

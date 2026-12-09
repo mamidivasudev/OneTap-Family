@@ -117,6 +117,8 @@
     <string name="voice_share_photo">आप छोटा सा नोट बोल या लिख सकते हैं। फिर %1$s को भेजने के लिए हरा बटन दबाएँ।</string>
     <string name="voice_location">अपनी लोकेशन %1$s को भेजने के लिए हरा बटन दबाएँ।</string>
     <string name="voice_sos">आपातकालीन स्क्रीन। %1$s को अभी फ़ोन करने के लिए लाल बटन दबाएँ, या 112 पर कॉल करें।</string>
+    <string name="voice_family">जो परिवार का सदस्य आपकी मदद करेगा उसका नाम और फ़ोन नंबर डालें। फिर सेव करें।</string>
+    <string name="voice_settings">यहाँ आप भाषा बदल सकते हैं, होम स्क्रीन पर कौन से बटन दिखें यह चुन सकते हैं, और परिवार संभाल सकते हैं।</string>
     <string name="home_config_title">होम स्क्रीन बटन</string>
     <string name="home_config_short_hint">बटन चालू या बंद करें</string>
     <string name="home_config_hint">होम स्क्रीन पर दिखने वाले बटन चालू या बंद करें</string>

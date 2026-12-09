@@ -117,6 +117,8 @@
     <string name="voice_share_photo">చిన్న నోట్ చెప్పవచ్చు లేదా టైప్ చేయవచ్చు. తర్వాత %1$s కు పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
     <string name="voice_location">మీ లొకేషన్‌ను %1$s కు పంపడానికి ఆకుపచ్చ బటన్ నొక్కండి.</string>
     <string name="voice_sos">అత్యవసర స్క్రీన్. %1$s కు ఇప్పుడే ఫోన్ చేయడానికి ఎరుపు బటన్ నొక్కండి, లేదా 112 కు కాల్ చేయండి.</string>
+    <string name="voice_family">మీకు సహాయం చేసే కుటుంబ సభ్యుని పేరు, ఫోన్ నంబర్ ఇవ్వండి. తర్వాత సేవ్ చేయండి.</string>
+    <string name="voice_settings">ఇక్కడ భాష మార్చవచ్చు, హోమ్ స్క్రీన్‌లో ఏ బటన్లు కనిపించాలో ఎంచుకోవచ్చు, కుటుంబాన్ని నిర్వహించవచ్చు.</string>
     <string name="home_config_title">హోమ్ స్క్రీన్ బటన్లు</string>
     <string name="home_config_short_hint">బటన్లను ఆన్/ఆఫ్ చేయండి</string>
     <string name="home_config_hint">హోమ్ స్క్రీన్‌లో కనిపించే బటన్లను ఆన్ లేదా ఆఫ్ చేయండి</string>
