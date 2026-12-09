@@ -101,6 +101,12 @@ object AmountInput {
         return value > 0.0 && value <= MAX
     }
 
+    /** Normalises keypad input ("350", "350.", "350.5") or returns null when it is not a payable amount. */
+    fun normalizeOrNull(s: String): String? {
+        val t = s.trimEnd('.')
+        return if (isValid(t)) normalize(t) else null
+    }
+
     /** "350" -> "350.00", "350.5" -> "350.50" */
     fun normalize(s: String): String = BigDecimal(s).setScale(2, RoundingMode.HALF_UP).toPlainString()
 }

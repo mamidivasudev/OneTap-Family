@@ -91,6 +91,7 @@ import com.thodu.familyassist.util.buildLocationMessage
 import com.thodu.familyassist.util.buildPhotoHelpMessage
 import com.thodu.familyassist.util.buildSosMessage
 import com.thodu.familyassist.util.fetchBestLocation
+import com.thodu.familyassist.util.speechIntent
 import com.thodu.familyassist.util.getBatteryPercent
 import com.thodu.familyassist.util.hasLocationPermission
 import com.thodu.familyassist.util.saveShareBitmap
@@ -356,10 +357,7 @@ fun SharePhotoScreen(
                 )
                 FilledIconButton(
                     onClick = {
-                        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-                            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-                            putExtra(RecognizerIntent.EXTRA_PROMPT, context.getString(R.string.photo_note_hint))
-                        }
+                        val intent = speechIntent(context, context.getString(R.string.photo_note_hint))
                         try {
                             speechLauncher.launch(intent)
                         } catch (_: ActivityNotFoundException) {
@@ -578,10 +576,23 @@ fun SosScreen(
     val callBackup = rememberCaller(backupMember?.phone.orEmpty())
     var coords by remember { mutableStateOf<Pair<Double, Double>?>(null) }
     val battery = remember { getBatteryPercent(context) }
+    var locGranted by remember { mutableStateOf(hasLocationPermission(context)) }
+    val sosLocLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestMultiplePermissions()
+    ) { result -> locGranted = result.values.any { it } }
 
     LaunchedEffect(Unit) {
-        val loc = fetchBestLocation(context)
-        coords = loc?.let { it.latitude to it.longitude }
+        if (!locGranted) {
+            sosLocLauncher.launch(
+                arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
+            )
+        }
+    }
+    LaunchedEffect(locGranted) {
+        if (locGranted) {
+            val loc = fetchBestLocation(context)
+            coords = loc?.let { it.latitude to it.longitude }
+        }
     }
 
     Column(
@@ -598,6 +609,7 @@ fun SosScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
+                .verticalScroll(rememberScrollState())
                 .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp),
         ) {
@@ -678,7 +690,6 @@ fun SosScreen(
                 }
             }
 
-            Spacer(Modifier.weight(1f))
             GoBackButton(onClick = onBack)
         }
     }

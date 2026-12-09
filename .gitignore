@@ -11,5 +11,3 @@
 *.apk
 *.aab
 *.jks
-# Your own Firebase config (do not publish)
-/app/google-services.json

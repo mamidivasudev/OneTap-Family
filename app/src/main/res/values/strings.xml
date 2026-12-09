@@ -46,6 +46,7 @@
     <string name="scan_hint">Point at the shop QR code, or tap Take photo</string>
     <string name="take_photo">Take photo</string>
     <string name="scan_not_upi">Could not capture QR or photo. Try again.</string>
+    <string name="scan_not_upi_qr">This QR is not a UPI payment QR. Point at a shop\'s UPI QR, or tap Take Photo.</string>
     <string name="camera_needed">Camera permission is needed to scan or photograph the QR code</string>
     <string name="allow_camera">Allow camera</string>
     <string name="amount_title">Enter amount</string>
@@ -113,6 +114,7 @@
 
     <!-- Settings -->
     <string name="settings_title">Settings</string>
+    <string name="home_empty_hint">All buttons are hidden. Open Settings to turn them back on.</string>
     <string name="language_title">Choose language</string>
     <string name="voice_guide_title">Voice guidance</string>
     <string name="voice_guide_hint">Speak instructions in your language</string>

@@ -235,7 +235,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun onAmountEntered(draft: PayDraft, rawAmount: String) {
-        val amount = AmountInput.normalize(rawAmount) ?: return
+        val amount = AmountInput.normalizeOrNull(rawAmount) ?: return
         _screen.value = Screen.ParentSharePay(draft, amount, fromAmount = true)
     }
 

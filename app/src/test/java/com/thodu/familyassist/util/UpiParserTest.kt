@@ -86,6 +86,15 @@ class UpiParserTest {
     }
 
     @Test
+    fun normalizeOrNullNeverThrows() {
+        assertEquals(null, AmountInput.normalizeOrNull(""))
+        assertEquals(null, AmountInput.normalizeOrNull("0."))
+        assertEquals(null, AmountInput.normalizeOrNull("0"))
+        assertEquals("350.00", AmountInput.normalizeOrNull("350."))
+        assertEquals("12.50", AmountInput.normalizeOrNull("12.5"))
+    }
+
+    @Test
     fun keypadEdgeCases() {
         assertEquals("0.", AmountInput.apply("", "."))
         assertEquals("1.5", AmountInput.apply("1.5", "."))

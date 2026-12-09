@@ -42,6 +42,7 @@
     <string name="scan_hint">दुकान के QR की ओर कैमरा करें या फ़ोटो लें</string>
     <string name="take_photo">फ़ोटो लें</string>
     <string name="scan_not_upi">QR या फ़ोटो नहीं मिल सका। फिर कोशिश करें।</string>
+    <string name="scan_not_upi_qr">यह UPI पेमेंट QR नहीं है। दुकान का UPI QR दिखाएँ या फ़ोटो लें।</string>
     <string name="camera_needed">QR कोड के लिए कैमरे की अनुमति चाहिए</string>
     <string name="allow_camera">कैमरा चालू करें</string>
     <string name="amount_title">रकम डालें</string>
@@ -102,6 +103,7 @@
     <string name="sos_call_112">आपातकालीन सेवा (112) कॉल</string>
 
     <string name="settings_title">सेटिंग्स</string>
+    <string name="home_empty_hint">सभी बटन छिपे हैं। उन्हें वापस चालू करने के लिए सेटिंग्स खोलें।</string>
     <string name="language_title">भाषा चुनें</string>
     <string name="voice_guide_title">आवाज़ मार्गदर्शन</string>
     <string name="voice_guide_hint">अपनी भाषा में निर्देश सुनें</string>

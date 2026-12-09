@@ -42,6 +42,7 @@
     <string name="scan_hint">షాప్ QR వైపు చూపండి లేదా ఫోటో తీయండి</string>
     <string name="take_photo">ఫోటో తీయండి</string>
     <string name="scan_not_upi">QR లేదా ఫోటో తీయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="scan_not_upi_qr">ఇది UPI చెల్లింపు QR కాదు. దుకాణం UPI QR చూపించండి లేదా ఫోటో తీయండి.</string>
     <string name="camera_needed">QR కోడ్ ఫోటో తీయడానికి కెమెరా అనుమతి కావాలి</string>
     <string name="allow_camera">కెమెరా అనుమతించండి</string>
     <string name="amount_title">మొత్తం నమోదు చేయండి</string>
@@ -102,6 +103,7 @@
     <string name="sos_call_112">అత్యవసర సేవ (112) కాల్</string>
 
     <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="home_empty_hint">అన్ని బటన్లు దాచబడ్డాయి. తిరిగి ఆన్ చేయడానికి సెట్టింగ్‌లు తెరవండి.</string>
     <string name="language_title">భాషను ఎంచుకోండి</string>
     <string name="voice_guide_title">వాయిస్ గైడెన్స్</string>
     <string name="voice_guide_hint">మీ భాషలో సూచనలు వినిపిస్తాయి</string>

@@ -453,6 +453,36 @@ fun ParentHomeScreen(
                 }
             }
 
+            val anyVisible = homeConfig.showPay || homeConfig.showCab || homeConfig.showAskPhoto ||
+                homeConfig.showLocation || homeConfig.showSos || homeConfig.showWhatsAppCall ||
+                homeConfig.showCall || (homeConfig.showBackupCall && backupMember != null)
+            if (!anyVisible) {
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(18.dp),
+                    colors = CardDefaults.cardColors(containerColor = ThoduCard),
+                ) {
+                    Column(
+                        Modifier.padding(20.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(14.dp),
+                    ) {
+                        Text(
+                            stringResource(R.string.home_empty_hint),
+                            fontSize = 18.sp,
+                            textAlign = TextAlign.Center,
+                        )
+                        BigButton(
+                            text = stringResource(R.string.settings_title),
+                            color = ThoduGreen,
+                            icon = Icons.Filled.Settings,
+                            fontSize = 22.sp,
+                            onClick = onOpenSettings,
+                        )
+                    }
+                }
+            }
+
             Spacer(Modifier.height(6.dp))
         }
     }
@@ -470,7 +500,7 @@ fun AmountScreen(
     onBack: () -> Unit,
 ) {
     var input by remember { mutableStateOf("") }
-    val valid = AmountInput.normalize(input) != null
+    val valid = AmountInput.normalizeOrNull(input) != null
 
     Column(
         Modifier

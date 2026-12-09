@@ -66,6 +66,7 @@ import com.thodu.familyassist.R
 import com.thodu.familyassist.util.Feedback
 import com.thodu.familyassist.util.UpiParser
 import com.thodu.familyassist.util.saveShareBitmap
+import com.thodu.familyassist.util.toast
 import java.util.concurrent.Executors
 import java.util.concurrent.atomic.AtomicBoolean
 
@@ -275,6 +276,9 @@ private fun QrCameraPreview(
     AndroidView(factory = { previewView }, modifier = Modifier.fillMaxSize())
 }
 
+@Volatile
+private var lastNotUpiToast = 0L
+
 @androidx.annotation.OptIn(androidx.camera.core.ExperimentalGetImage::class)
 private fun analyze(
     proxy: ImageProxy,
@@ -292,8 +296,16 @@ private fun analyze(
     scanner.process(image)
         .addOnSuccessListener { codes ->
             val raw = codes.firstNotNullOfOrNull { it.rawValue }
-            if (raw != null && UpiParser.parse(raw) != null && handled.compareAndSet(false, true)) {
-                previewView.post { onQr(raw) }
+            if (raw != null) {
+                if (UpiParser.parse(raw) != null) {
+                    if (handled.compareAndSet(false, true)) previewView.post { onQr(raw) }
+                } else {
+                    val now = System.currentTimeMillis()
+                    if (now - lastNotUpiToast > 4_000) {
+                        lastNotUpiToast = now
+                        previewView.post { toast(previewView.context, R.string.scan_not_upi_qr) }
+                    }
+                }
             }
         }
         .addOnCompleteListener { proxy.close() }

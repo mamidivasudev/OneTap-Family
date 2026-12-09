@@ -78,6 +78,7 @@ import androidx.compose.foundation.Image
 import com.thodu.familyassist.R
 import com.thodu.familyassist.data.FamilyMember
 import com.thodu.familyassist.util.buildCabMessage
+import com.thodu.familyassist.util.speechIntent
 import com.thodu.familyassist.util.fetchBestLocation
 import com.thodu.familyassist.util.getBatteryPercent
 import com.thodu.familyassist.util.hasLocationPermission
@@ -342,10 +343,7 @@ fun CabScreen(
                         }
                         FilledIconButton(
                             onClick = {
-                                val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-                                    putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-                                    putExtra(RecognizerIntent.EXTRA_PROMPT, context.getString(R.string.cab_destination))
-                                }
+                                val intent = speechIntent(context, context.getString(R.string.cab_destination))
                                 try {
                                     speechLauncher.launch(intent)
                                 } catch (_: ActivityNotFoundException) {

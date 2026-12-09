@@ -367,10 +367,26 @@ suspend fun fetchBestLocation(context: Context): Location? {
     }
 }
 
+/** Speech-recognition intent in the app's language (Telugu / Hindi / English-India). */
+fun speechIntent(context: Context, prompt: String): Intent {
+    val tag = when (com.thodu.familyassist.data.Prefs(context).language) {
+        "te" -> "te-IN"
+        "hi" -> "hi-IN"
+        else -> "en-IN"
+    }
+    return Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+        putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL, android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+        putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, tag)
+        putExtra(android.speech.RecognizerIntent.EXTRA_PROMPT, prompt)
+    }
+}
+
 object Feedback {
     fun tap(context: Context) {
         try {
-            ToneGenerator(AudioManager.STREAM_NOTIFICATION, 80).startTone(ToneGenerator.TONE_PROP_ACK, 200)
+            val tone = ToneGenerator(AudioManager.STREAM_NOTIFICATION, 80)
+            tone.startTone(ToneGenerator.TONE_PROP_ACK, 200)
+            android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({ tone.release() }, 400)
         } catch (_: Exception) {
         }
         try {
